@@ -1,0 +1,3 @@
+syafiq|lot1418|ACC454466|1234|1000000.0
+haziq|jalan turi|ACC406841|1234|1.0E8
+Arieff Iskandar|poop|ACC767133|00000|1006530.0
